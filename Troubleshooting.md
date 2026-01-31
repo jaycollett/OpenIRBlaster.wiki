@@ -6,7 +6,7 @@ This page covers common issues and solutions for the OpenIRBlaster.
 
 ### Device won't power on
 - **Check USB-C cable**: Some cables are charge-only. Try a different cable.
-- **Verify power source**: Ensure your USB power source provides at least 500mA at 5V.
+- **Verify power source**: Ensure your USB power source provides at least 1A at 5V.
 - **Inspect solder joints**: Cold solder joints on the USB-C connector or AZ1117 regulator are common culprits.
 
 ### Device powers on but won't connect to WiFi
@@ -30,6 +30,9 @@ This page covers common issues and solutions for the OpenIRBlaster.
 - **Check LED orientation**: Ensure IR LEDs are installed with correct polarity (longer leg = anode).
 - **MOSFET solder joint**: Verify the IRLML6344 MOSFET has good solder connections.
 - **Power supply**: Weak IR can indicate insufficient current. Each LED draws ~100mA when transmitting.
+
+### Verifying IR LED operation
+- **Cellphone camera trick**: If you're unsure whether the IR LEDs are actually working, use your cellphone camera in video mode while transmitting a code. The camera sensor can detect IR light that's invisible to the naked eye—you'll see a faint purple/white glow from the LEDs when they're transmitting.
 
 ### IR receiver not learning codes
 - **Distance**: Hold your remote 2-6 inches from the receiver during learning.

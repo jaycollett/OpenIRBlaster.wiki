@@ -2,7 +2,7 @@
 
 Welcome to the OpenIRBlaster documentation! This wiki contains technical details, build instructions, and troubleshooting guides for the OpenIRBlaster project.
 
-## 📖 Documentation
+## Documentation
 
 | Page | Description |
 |------|-------------|
@@ -13,14 +13,14 @@ Welcome to the OpenIRBlaster documentation! This wiki contains technical details
 | [[Troubleshooting]] | Common issues and solutions |
 | [[FAQ]] | Frequently asked questions |
 
-## 🚀 Quick Links
+## Quick Links
 
 - **GitHub Repository**: [jaycollett/OpenIRBlaster](https://github.com/jaycollett/OpenIRBlaster)
 - **Order PCBs**: [OSHPark Project](https://oshpark.com/shared_projects/xxxxx) *(link coming soon)*
 - **Blog Post**: [OpenIRBlaster Introduction](https://www.jaycollett.com/?p=1692)
 - **ESPHome Component**: `jaycollett.openirblaster`
 
-## 🔧 Key Specifications
+## Key Specifications
 
 | Spec | Value |
 |------|-------|
@@ -28,9 +28,9 @@ Welcome to the OpenIRBlaster documentation! This wiki contains technical details
 | IR Transmit | 4x IR333-A LEDs @ ~100mA each |
 | IR Receive | TSOP38238 (38kHz) |
 | Power | USB-C, 5V |
-| Coverage | 360° IR transmission |
+| Coverage | 360 degree IR transmission |
 
-## 🤝 Contributing
+## Contributing
 
 Found a bug? Have an improvement? 
 - Open an [Issue](https://github.com/jaycollett/OpenIRBlaster/issues)

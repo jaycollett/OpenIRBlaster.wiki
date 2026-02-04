@@ -53,4 +53,4 @@ For testing, you can wire up the components on a breadboard:
 
 ---
 
-*See [[Troubleshooting]] for hardware debugging tips.*
+*See [Troubleshooting](Troubleshooting) for hardware debugging tips.*

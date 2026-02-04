@@ -260,4 +260,4 @@ If you want to use this integration with your own hardware project, you have two
 - Verify the `esphome.openirblaster_learned` event is being fired (check HA Developer Tools > Events)
 - Ensure the IR receiver is wired correctly (GPIO5 for TSOP38238)
 
-See the [[Troubleshooting]] page for more solutions.
+See the [Troubleshooting](Troubleshooting) page for more solutions.

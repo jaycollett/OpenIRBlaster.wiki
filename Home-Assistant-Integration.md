@@ -146,4 +146,4 @@ Learned codes are stored in `.storage/openirblaster_{entry_id}.json` and include
 
 ---
 
-*See [[Troubleshooting]] for common issues and solutions.*
+*See [Troubleshooting](Troubleshooting) for common issues and solutions.*

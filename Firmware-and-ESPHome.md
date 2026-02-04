@@ -8,20 +8,32 @@ This page covers firmware installation and ESPHome configuration for OpenIRBlast
 
 ### Option 1: Pre-built Binary (Easiest)
 
+A pre-compiled binary is available for ESP8266 devices. No build tools required.
+
 1. Download `factory_flash.bin` from [releases](https://github.com/jaycollett/OpenIRBlaster/releases)
-2. Flash using [ESPHome Web Flasher](https://web.esphome.io/) or esptool
-3. Connect to "OpenIRBlaster Setup" WiFi and configure your network
+2. Flash using [ESPHome Web Flasher](https://web.esphome.io/) or esptool:
+   ```bash
+   esptool.py write_flash 0x0 factory_flash.bin
+   ```
+3. Connect to "OpenIRBlaster Setup" WiFi hotspot and configure your network
 4. The device will appear in Home Assistant's ESPHome integration for adoption
 
-### Option 2: Build from Source
+### Option 2: Build from ESPHome YAML
+
+If you prefer to compile the firmware yourself or want to customize it:
 
 1. Copy `hardware/firmware/factory_flash.yaml` to your ESPHome dashboard
 2. Compile and flash to your ESP device
 3. Connect to "OpenIRBlaster Setup" WiFi and configure your network
 
+This option is useful if you want to:
+- Customize the firmware (add sensors, change pins, etc.)
+- Use an ESP32 instead of ESP8266
+- Include additional ESPHome components
+
 ### First-Time USB Flash
 
-For new devices without existing firmware:
+For new devices without existing firmware, connect via USB and run:
 
 ```bash
 esphome run factory_flash.yaml --device /dev/ttyUSB0

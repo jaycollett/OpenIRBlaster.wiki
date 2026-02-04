@@ -24,16 +24,16 @@ OpenIRBlaster combines an ESP8266-based microcontroller with a 360-degree IR LED
 ## Documentation
 
 ### Getting Started
-- [[Hardware Overview]] — Schematic walkthrough, component selection, and design rationale
-- [[Building Your Own]] — PCB assembly guide with step-by-step instructions
+- [[Hardware-Overview|Hardware Overview]] - Schematic walkthrough, component selection, and design rationale
+- [[Building Your Own]] - PCB assembly guide with step-by-step instructions
 
 ### Configuration
-- [[Firmware & ESPHome]] — Flashing instructions, YAML configuration, and customization options
-- [[Home Assistant Integration]] — Device setup, entity configuration, and automation examples
+- [[Firmware-and-ESPHome|Firmware & ESPHome]] - Flashing instructions, YAML configuration, and customization options
+- [[Home-Assistant-Integration|Home Assistant Integration]] - Device setup, entity configuration, and automation examples
 
 ### Reference
-- [[Troubleshooting]] — Common issues and solutions
-- [[FAQ]] — Frequently asked questions
+- [[Troubleshooting]] - Common issues and solutions
+- [[FAQ]] - Frequently asked questions
 
 ---
 
